@@ -50,11 +50,11 @@ fi
 Set up a regular script (every minute or less) in [Control Panel - Task Scheduler](https://kb.synology.com/en-uk/DSM/help/DSM/AdminCenter/system_taskscheduler?version=7)
 of type 'User-defined script' with the following settings:
 
-![](images/taskscheduler.png)
+![](https://github.com/cmeury/bread-bucket/blob/main/images/taskscheduler.png)
 
 And this script:
 
-![](images/runcommand.png)
+![](https://github.com/cmeury/bread-bucket/blob/main/images/runcommand.png)
 
 ```bash
 cd /volume1/Drive
