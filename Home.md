@@ -1,5 +1,5 @@
 Welcome to the bread-bucket wiki!
 
 Hosting Examples:
-* [Synology NAS](./synology.md)
-* [UnRaid](./unraid.md)
+* [Synology NAS](Synology NAS Hosting Instructions)
+* [UnRaid](UnRaid Hosting Instructions)
